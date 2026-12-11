@@ -43,3 +43,7 @@ firebase-debug.log
 # Android release build artifacts
 android/app/release/
 
+# Local audit notes
+anti-slop/
+
+

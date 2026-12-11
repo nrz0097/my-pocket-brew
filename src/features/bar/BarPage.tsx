@@ -85,7 +85,6 @@ export function BarPage() {
             <div className={styles.cardIconCircle}>
               <DropIcon size={22} weight="fill" />
             </div>
-            <span className={styles.cardBadge}>New</span>
           </div>
 
           <div className={styles.cardContent}>
@@ -112,9 +111,6 @@ export function BarPage() {
             <div className={styles.cardIconCircle}>
               <BookOpenIcon size={22} weight="fill" />
             </div>
-            <span className={styles.cardBadge} style={{ background: 'rgba(255, 255, 255, 0.2)', color: '#fff' }}>
-              Menu
-            </span>
           </div>
 
           <div className={styles.cardContent}>

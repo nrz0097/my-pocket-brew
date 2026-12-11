@@ -127,7 +127,7 @@
 
 .manualInput {
   width: 80px;
-  height: 34px;
+  height: 44px;
   text-align: center;
   font-size: var(--text-sm);
   font-weight: 700;
@@ -136,13 +136,13 @@
   background: var(--surface-2);
   color: var(--text);
   font-variant-numeric: tabular-nums;
-  outline: none;
   box-sizing: border-box;
   transition: all 150ms ease;
 }
 
-.manualInput:focus {
+.manualInput:focus-visible {
   border-color: var(--border-focus);
   background: var(--surface);
-  box-shadow: 0 0 0 2px var(--accent-glow);
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
 }

@@ -2,6 +2,9 @@
 
 **My Pocket Brew** adalah aplikasi catatan kopi **100% offline** untuk barista, *home brewer*, dan pecinta kopi. Semua catatan kalibrasi espresso, resep seduh manual (*manual brew*), resep minuman bar, hingga koleksi bungkus biji kopi tersimpan langsung di perangkat Anda — **tanpa perlu login, tanpa akun, dan tanpa koneksi internet**.
 
+> [!NOTE]
+> **Catatan Pengembangan (Vibecoding):** Aplikasi ini dibuat menggunakan metode *vibecoding* (pengembangan berbantuan AI). Oleh karena itu, masih ada kemungkinan ditemukan bug, kekurangan tampilan di beberapa ukuran layar, atau perilaku yang belum sempurna. Disarankan untuk rutin mencadangkan data melalui fitur **Ekspor JSON** di menu *Other*, dan silakan laporkan kendala melalui tab *Issues* jika menemukan bug.
+
 ---
 
 ## Download APK Android

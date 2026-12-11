@@ -28,8 +28,8 @@
 }
 
 .backBtn {
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-full);
   background: transparent;
   border: none;
@@ -316,43 +316,28 @@
 }
 
 .tagBloom {
-  background: #fef3c7;
-  color: #b45309;
-}
-
-:root[data-theme='dark'] .tagBloom {
-  background: #451a03;
-  color: #fde68a;
+  background: var(--accent-tint);
+  color: var(--accent);
 }
 
 .tagPour {
-  background: #e0f2fe;
-  color: #0369a1;
+  background: rgba(22, 31, 40, 0.09);
+  color: #161f28;
 }
 
 :root[data-theme='dark'] .tagPour {
-  background: #082f49;
-  color: #bae6fd;
+  background: rgba(245, 240, 236, 0.14);
+  color: #f5f0ec;
 }
 
 .tagDrawdown {
-  background: #f3e8ff;
-  color: #7e22ce;
-}
-
-:root[data-theme='dark'] .tagDrawdown {
-  background: #3b0764;
-  color: #e9d5ff;
+  background: var(--danger-tint);
+  color: var(--danger);
 }
 
 .tagTunggu {
-  background: #f1f5f9;
-  color: #475569;
-}
-
-:root[data-theme='dark'] .tagTunggu {
-  background: #1e293b;
-  color: #cbd5e1;
+  background: var(--surface-2);
+  color: var(--text-muted);
 }
 
 .tagDefault {

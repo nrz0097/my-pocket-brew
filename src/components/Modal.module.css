@@ -18,9 +18,7 @@
 
 @media (min-width: 600px) {
   .backdrop {
-    background: rgba(0, 0, 0, 0.65);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    background: rgba(12, 17, 23, 0.72);
     align-items: center;
     justify-content: center;
     padding: var(--space-5);
@@ -84,8 +82,8 @@
 }
 
 .closeButton {
-  width: 32px;
-  height: 32px;
+  width: 44px;
+  height: 44px;
   display: inline-flex;
   align-items: center;
   justify-content: center;

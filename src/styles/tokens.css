@@ -1,38 +1,38 @@
 :root {
   color-scheme: light;
 
-  /* Canvas & Surfaces */
-  --canvas: #f8f9fa;
-  --surface: #ffffff;
-  --surface-2: #f1f3f6;
-  --surface-hover: #e9ecef;
-  --surface-active: #fdf5ec;
+  /* Canvas & Surfaces (Warm Cream from Logo) */
+  --canvas: #f5f0ec;
+  --surface: #fffdfb;
+  --surface-2: #ede6df;
+  --surface-hover: #e5dcd3;
+  --surface-active: #f7ece3;
 
-  /* Typography Colors */
-  --text: #0f172a;
-  --text-muted: #64748b;
-  --text-inverse: #ffffff;
-  --border: #e2e8f0;
-  --border-focus: #c26715;
+  /* Typography Colors (Deep Slate Navy from Logo) */
+  --text: #161f28;
+  --text-muted: #525e6b;
+  --text-inverse: #f5f0ec;
+  --border: #ddd4cb;
+  --border-focus: #a15623;
 
-  /* Coffee Amber Accent */
-  --accent: #c26715;
-  --accent-hover: #a8540d;
-  --accent-tint: #fef3e7;
-  --accent-glow: rgba(194, 103, 21, 0.2);
+  /* Terracotta Caramel Accent (from Logo Pocket, AA-safe) */
+  --accent: #a15623;
+  --accent-hover: #87451a;
+  --accent-tint: #f6e7db;
+  --accent-glow: rgba(161, 86, 35, 0.22);
   --on-accent: #ffffff;
 
-  /* Status */
-  --danger: #ef4444;
-  --danger-tint: #fef2f2;
-  --success: #10b981;
-  --success-tint: #ecfdf5;
+  /* Status (Brick Red from Logo Stopwatch Needle) */
+  --danger: #b84032;
+  --danger-tint: #f9e8e6;
+  --success: #2a7a5c;
+  --success-tint: #e6f4ee;
 
   /* Navigation - 100% Solid (Bukan Semi-Transparan) */
-  --nav-bg: #ffffff;
-  --nav-border: #e2e8f0;
-  --nav-text: #64748b;
-  --nav-active: #c26715;
+  --nav-bg: #fffdfb;
+  --nav-border: #ddd4cb;
+  --nav-text: #525e6b;
+  --nav-active: #a15623;
 
   /* Typography */
   --font-sans: 'Plus Jakarta Sans Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -74,38 +74,38 @@
 :root[data-theme='dark'] {
   color-scheme: dark;
 
-  /* Canvas & Surfaces (Modern Deep Obsidian) */
-  --canvas: #0c0e12;
-  --surface: #14171f;
-  --surface-2: #1c202a;
-  --surface-hover: #242a37;
-  --surface-active: #2a2017;
+  /* Canvas & Surfaces (Deep Slate Navy from Logo) */
+  --canvas: #161f28;
+  --surface: #1e2935;
+  --surface-2: #263443;
+  --surface-hover: #2f4052;
+  --surface-active: #2e2924;
 
-  /* Typography Colors */
-  --text: #f3f4f6;
-  --text-muted: #8e95a2;
-  --text-inverse: #0c0e12;
-  --border: rgba(255, 255, 255, 0.08);
-  --border-focus: #e58b24;
+  /* Typography Colors (Warm Cream from Logo) */
+  --text: #f5f0ec;
+  --text-muted: #9fb0c2;
+  --text-inverse: #161f28;
+  --border: rgba(245, 240, 236, 0.11);
+  --border-focus: #d48c5a;
 
-  /* Golden Amber Coffee Accent */
-  --accent: #e58b24;
-  --accent-hover: #f59e0b;
-  --accent-tint: rgba(229, 139, 36, 0.14);
-  --accent-glow: rgba(229, 139, 36, 0.28);
-  --on-accent: #0c0e12;
+  /* Warm Terracotta Accent (from Logo Pocket) */
+  --accent: #d48c5a;
+  --accent-hover: #df9e70;
+  --accent-tint: rgba(212, 140, 90, 0.16);
+  --accent-glow: rgba(212, 140, 90, 0.26);
+  --on-accent: #161f28;
 
-  /* Status */
-  --danger: #f87171;
-  --danger-tint: rgba(239, 68, 68, 0.15);
-  --success: #34d399;
-  --success-tint: rgba(16, 185, 129, 0.15);
+  /* Status (Brick Red from Logo Stopwatch Needle, AA-safe on Dark) */
+  --danger: #e87566;
+  --danger-tint: rgba(184, 64, 50, 0.22);
+  --success: #5cc99d;
+  --success-tint: rgba(42, 122, 92, 0.22);
 
   /* Navigation - 100% Solid Dark */
-  --nav-bg: #16181d;
-  --nav-border: rgba(255, 255, 255, 0.08);
-  --nav-text: #8e95a2;
-  --nav-active: #e58b24;
+  --nav-bg: #1b2530;
+  --nav-border: rgba(245, 240, 236, 0.11);
+  --nav-text: #9fb0c2;
+  --nav-active: #d48c5a;
 
   /* Shadows in Dark Mode */
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);

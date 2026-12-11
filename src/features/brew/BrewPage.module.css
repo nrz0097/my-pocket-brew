@@ -62,8 +62,8 @@
 }
 
 .compassQuickBtn {
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-control);
   border: 1px solid var(--border);
   background: var(--surface);
@@ -156,10 +156,10 @@
 .searchInput {
   width: 100%;
   padding-left: 38px !important;
-  padding-right: 32px !important;
-  height: 38px !important;
-  font-size: var(--text-xs) !important;
-  border-radius: var(--radius-full) !important;
+  padding-right: 44px !important;
+  height: 44px !important;
+  font-size: var(--text-sm) !important;
+  border-radius: var(--radius-control) !important;
   background: var(--surface) !important;
   border: 1px solid var(--border) !important;
   box-shadow: var(--shadow-sm);
@@ -171,11 +171,11 @@
 
 .clearSearchBtn {
   position: absolute;
-  right: 10px;
-  width: 20px;
-  height: 20px;
+  right: 0;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-full);
-  background: var(--surface-2);
+  background: transparent;
   border: none;
   display: flex;
   align-items: center;

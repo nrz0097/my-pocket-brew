@@ -15,7 +15,7 @@ async function terapkan(pilihan: PilihanTema) {
   const gelap = pilihan === 'gelap' || (pilihan === 'sistem' && media().matches)
   document.documentElement.dataset.theme = gelap ? 'dark' : 'light'
 
-  const bgHex = gelap ? '#0C0E12' : '#F8F9FA'
+  const bgHex = gelap ? '#161F28' : '#F5F0EC'
   document
     .querySelector('meta[name="theme-color"]')
     ?.setAttribute('content', bgHex)
@@ -27,11 +27,11 @@ async function terapkan(pilihan: PilihanTema) {
       if (gelap) {
         // Latar status bar gelap solid -> Ikon putih/terang
         await StatusBar.setStyle({ style: Style.Dark })
-        await StatusBar.setBackgroundColor({ color: '#0C0E12' })
+        await StatusBar.setBackgroundColor({ color: '#161F28' })
       } else {
         // Latar status bar terang solid -> Ikon hitam/gelap
         await StatusBar.setStyle({ style: Style.Light })
-        await StatusBar.setBackgroundColor({ color: '#F8F9FA' })
+        await StatusBar.setBackgroundColor({ color: '#F5F0EC' })
       }
     } catch {
       // Abaikan jika status bar plugin belum siap

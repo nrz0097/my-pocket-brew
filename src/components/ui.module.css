@@ -109,12 +109,10 @@
 .buttonPrimary {
   background: var(--accent);
   color: var(--on-accent);
-  box-shadow: 0 2px 10px var(--accent-glow);
 }
 
 .buttonPrimary:hover:not(:disabled) {
   background: var(--accent-hover);
-  box-shadow: 0 4px 14px var(--accent-glow);
 }
 
 .buttonSecondary {
@@ -150,10 +148,10 @@
 }
 
 .buttonSmall {
-  min-height: 36px;
+  min-height: 44px;
   padding: 0 var(--space-3);
   font-size: var(--text-xs);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-control);
 }
 
 /* Form controls */
@@ -190,7 +188,6 @@
   color: var(--text);
   font-size: var(--text-sm);
   font-family: inherit;
-  outline: none;
   width: 100%;
   min-width: 0;
   max-width: 100%;
@@ -226,7 +223,8 @@
 .textarea:focus-visible {
   border-color: var(--border-focus);
   background: var(--surface);
-  box-shadow: 0 0 0 3px var(--accent-glow);
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
 }
 
 /* Cards & Badges */

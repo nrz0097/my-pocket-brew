@@ -1,9 +1,7 @@
 .overlay {
   position: fixed;
   inset: 0;
-  background-color: rgba(0, 0, 0, 0.65);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background-color: rgba(12, 17, 23, 0.72);
   z-index: 1100;
   display: flex;
   flex-direction: column;
@@ -86,8 +84,8 @@
   background: var(--surface-2);
   border: 1px solid var(--border);
   color: var(--text-muted);
-  width: 32px;
-  height: 32px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-full);
   display: flex;
   align-items: center;
@@ -97,11 +95,16 @@
   flex-shrink: 0;
 }
 
-.closeButton:hover,
+.closeButton:hover {
+  background: var(--surface-hover);
+  color: var(--text);
+}
+
 .closeButton:focus-visible {
   background: var(--surface-hover);
   color: var(--text);
-  outline: none;
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .content {
