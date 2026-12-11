@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="favBg" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#28201B"/>
+      <stop offset="60%" stop-color="#191411"/>
+      <stop offset="100%" stop-color="#0E0B0A"/>
+    </radialGradient>
+    <linearGradient id="favDrop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F29C4B"/>
+      <stop offset="100%" stop-color="#C26017"/>
+    </linearGradient>
+    <linearGradient id="favCup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EDE6DD"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded rect -->
+  <rect width="512" height="512" rx="112" fill="url(#favBg)"/>
+
+  <!-- Dial Arc -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#F29C4B" stroke-width="3" stroke-dasharray="5 11" opacity="0.45"/>
+
+  <!-- Cup Body -->
+  <path d="M145 190 H367 V265 C367 325 317 375 256 375 C195 375 145 325 145 265 V190 Z" fill="url(#favCup)"/>
+
+  <!-- Cup Handle -->
+  <path d="M367 205 H388 C408 205 425 222 425 242 C425 262 408 279 388 279 H367" fill="none" stroke="url(#favCup)" stroke-width="20" stroke-linecap="round"/>
+
+  <!-- Crema Surface -->
+  <path d="M160 205 C190 220 220 195 256 208 C292 220 322 195 352 205 V260 C352 312 309 356 256 356 C203 356 160 312 160 260 V205 Z" fill="#251C17"/>
+
+  <!-- Amber Extraction Droplet -->
+  <path d="M256 220 C256 220 286 268 286 290 C286 306 272 320 256 320 C240 320 226 306 226 290 C226 268 256 220 256 220 Z" fill="url(#favDrop)"/>
+
+  <!-- Glitch Precision Marks -->
+  <rect x="210" y="278" width="22" height="4" rx="2" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="280" y="292" width="18" height="4" rx="2" fill="#FFFFFF" opacity="0.95"/>
+
+  <!-- Saucer -->
+  <rect x="120" y="390" width="272" height="18" rx="9" fill="url(#favCup)"/>
+</svg>

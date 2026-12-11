@@ -1,0 +1,469 @@
+.resetIconBtn {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 150ms ease;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.resetIconBtn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-tint);
+}
+
+.resetIconBtn:active {
+  transform: scale(0.92);
+}
+
+.resetIconBtn:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+
+/* Segmented Mode Tabs */
+.modeTabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  padding: 4px;
+  border-radius: var(--radius-control);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.modeTab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: calc(var(--radius-control) - 3px);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 150ms ease;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.modeTab:hover {
+  color: var(--text);
+}
+
+.modeTab:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+
+.modeTabActive {
+  background: var(--surface);
+  color: var(--accent);
+  border-color: var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Compass Card */
+.compassCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  box-shadow: var(--shadow-sm);
+}
+
+.compassHeader {
+  text-align: center;
+}
+
+.compassPrompt {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.svgWrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.compassSvg {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  touch-action: none;
+  user-select: none;
+  cursor: crosshair;
+  overflow: visible;
+}
+
+.outerCircle {
+  fill: var(--surface-2);
+  stroke: var(--border);
+  stroke-width: 1.5;
+}
+
+.midCircle {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+
+.axisLine {
+  stroke: var(--border);
+  stroke-width: 1.25;
+}
+
+.diagLine {
+  stroke: var(--border);
+  stroke-width: 1;
+  stroke-dasharray: 2 5;
+  opacity: 0.7;
+}
+
+.greenZone {
+  fill: var(--success-tint);
+  stroke: var(--success);
+  stroke-width: 1.5;
+}
+
+.centerLabel {
+  font-size: 11px;
+  font-weight: 800;
+  fill: var(--success);
+  pointer-events: none;
+}
+
+.centerSubLabel {
+  font-size: 9px;
+  font-weight: 600;
+  fill: var(--text-muted);
+  pointer-events: none;
+}
+
+.axisTitle {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  fill: var(--text);
+  pointer-events: none;
+}
+
+.axisSide {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  fill: var(--text);
+  pointer-events: none;
+}
+
+.axisSideSub {
+  font-size: 9px;
+  font-weight: 600;
+  fill: var(--text-muted);
+  pointer-events: none;
+}
+
+.mapWord {
+  font-size: 9.5px;
+  font-weight: 600;
+  fill: var(--text-muted);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.guideArrow {
+  stroke: var(--accent);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-dasharray: 5 4;
+  pointer-events: none;
+}
+
+.arrowHead {
+  fill: var(--accent);
+}
+
+.pinHalo {
+  fill: var(--accent-glow);
+  pointer-events: none;
+}
+
+.pinHaloBalanced {
+  fill: rgba(16, 185, 129, 0.22);
+  pointer-events: none;
+}
+
+.pinDot {
+  fill: var(--accent);
+  stroke: var(--surface);
+  stroke-width: 2.5;
+  pointer-events: none;
+}
+
+.pinDotBalanced {
+  fill: var(--success);
+  stroke: var(--surface);
+  stroke-width: 2.5;
+  pointer-events: none;
+}
+
+/* Preset Flavor Chips */
+.presetSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--border);
+}
+
+.presetTitle {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.presetGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.flavorChip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 6px 10px;
+  min-height: 40px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 140ms ease;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.flavorChip:hover {
+  border-color: var(--accent);
+  background: var(--accent-tint);
+}
+
+.flavorChip:active {
+  transform: scale(0.96);
+}
+
+.flavorChip:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+
+.flavorChipActive {
+  background: var(--accent-tint);
+  border-color: var(--accent);
+}
+
+.flavorChipMain {
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.flavorChipActive .flavorChipMain {
+  color: var(--accent);
+}
+
+.flavorChipSub {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--text-muted);
+  line-height: 1.25;
+}
+
+/* Result Recommendation Card */
+.resultCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-card);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  box-shadow: var(--shadow-sm);
+}
+
+.resultCardBalanced {
+  border-left-color: var(--success);
+}
+
+.resultHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.resultStatusRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.resultIcon {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.resultIconBalanced {
+  color: var(--success);
+  flex-shrink: 0;
+}
+
+.resultTitle {
+  font-size: var(--text-base);
+  font-weight: 800;
+  color: var(--text);
+  margin: 0;
+  letter-spacing: -0.015em;
+}
+
+.directionPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.directionPill {
+  font-size: 12px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.directionPillBalanced {
+  background: var(--success);
+  color: #ffffff;
+}
+
+.stepList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stepItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.stepNum {
+  width: 22px;
+  height: 22px;
+  border-radius: var(--radius-full);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.resultCardBalanced .stepNum {
+  color: var(--success);
+}
+
+.stepText {
+  font-size: var(--text-sm);
+  color: var(--text);
+  line-height: 1.5;
+  flex: 1;
+}
+
+.tipBox {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: var(--radius-control);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.tipIcon {
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.tipText {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.45;
+  margin: 0;
+}
+
+/* Legend Grid */
+.legendGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.legendItem {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.legendTitle {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.legendDetail {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 380px) {
+  .legendGrid {
+    grid-template-columns: 1fr;
+  }
+}

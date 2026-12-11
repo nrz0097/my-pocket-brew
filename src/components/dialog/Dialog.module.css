@@ -1,0 +1,235 @@
+/* Dialog Backdrop */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 2000;
+  display: flex;
+  padding: var(--space-4);
+  animation: fadeIn 150ms ease-out;
+  box-sizing: border-box;
+}
+
+/* Konfirmasi dialog di TENGAH layar */
+.backdropCenter {
+  align-items: center;
+  justify-content: center;
+}
+
+/* Alert notifikasi di BAWAH (di atas bottom bar) */
+.backdropBottom {
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: calc(76px + env(safe-area-inset-bottom));
+}
+
+/* Compact Modal Card */
+.dialogCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 360px;
+  box-sizing: border-box;
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  position: relative;
+}
+
+/* Animasi untuk dialog konfirmasi di tengah */
+.dialogCardCenter {
+  animation: fadeInScaleDialog 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Animasi untuk dialog alert di bawah */
+.dialogCardBottom {
+  animation: slideUpDialog 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dialogHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.iconWrapper {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-control);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.iconPrimary {
+  background: var(--accent-tint);
+  color: var(--accent);
+}
+
+.iconDanger {
+  background: var(--danger-tint);
+  color: var(--danger);
+}
+
+.iconWarning {
+  background: var(--accent-tint);
+  color: var(--accent);
+}
+
+.iconInfo {
+  background: var(--surface-2);
+  color: var(--text-muted);
+}
+
+.headerText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.dialogTitle {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.dialogMessage {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  line-height: 1.45;
+  margin: 0;
+  word-break: break-word;
+}
+
+/* Compact Actions */
+.dialogActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  padding-top: var(--space-1);
+}
+
+/* Compact Toast Container */
+.toastContainer {
+  position: fixed;
+  bottom: calc(76px + env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2100;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: var(--space-2);
+  pointer-events: none;
+  width: 90%;
+  max-width: 400px;
+}
+
+.toastPill {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 10px 16px;
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text);
+  animation: slideUpToast 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  transition: transform 150ms ease;
+  line-height: 1.35;
+}
+
+.toastPill:hover {
+  transform: scale(0.98);
+}
+
+.toastSuccess {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.toastSuccess .toastIcon {
+  color: var(--accent);
+}
+
+.toastError {
+  border-color: var(--danger);
+  color: var(--text);
+}
+
+.toastError .toastIcon {
+  color: var(--danger);
+}
+
+.toastWarning {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.toastWarning .toastIcon {
+  color: var(--accent);
+}
+
+.toastInfo .toastIcon {
+  color: var(--text-muted);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUpDialog {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes slideUpToast {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fadeInScaleDialog {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+

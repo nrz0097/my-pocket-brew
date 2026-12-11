@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#f4f5f7" />
+    <meta name="description" content="Catatan kalibrasi espresso, resep manual brew, dan koleksi biji kopi 100% offline." />
+    <meta name="screen-orientation" content="portrait" />
+    <meta name="x5-orientation" content="portrait" />
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <link rel="apple-touch-icon" href="/icon.png" />
+    <title>My Pocket Brew</title>
+    <script>
+      ;(function () {
+        // Tema Awal
+        var t = localStorage.getItem('gb-tema')
+        var dark = t === 'gelap' || (t !== 'terang' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        var meta = document.querySelector('meta[name="theme-color"]')
+        if (meta) meta.setAttribute('content', dark ? '#0c0e12' : '#f8f9fa')
+
+        // Kunci Orientasi Portrait (Screen Orientation API jika didukung)
+        if ('screen' in window && 'orientation' in window.screen && window.screen.orientation.lock) {
+          window.screen.orientation.lock('portrait-primary').catch(function () {
+            window.screen.orientation.lock('portrait').catch(function () {})
+          })
+        }
+
+        // Cegah zoom melalui Ctrl + mouse wheel / trackpad
+        document.addEventListener(
+          'wheel',
+          function (e) {
+            if (e.ctrlKey) e.preventDefault()
+          },
+          { passive: false }
+        )
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

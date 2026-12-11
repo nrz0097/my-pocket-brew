@@ -1,0 +1,3101 @@
+{
+  "metadata": {
+    "totalProducts": 49,
+    "activeProducts": 45,
+    "deletedProducts": 4,
+    "totalMappedMaterials": 59
+  },
+  "materialDictionary": {
+    "iarbj6wvy": {
+      "name": "Biji Kopi Robusta / House Blend",
+      "unit": "gr"
+    },
+    "ammptbkvs": {
+      "name": "Biji Kopi Arabika / Blend 2",
+      "unit": "gr"
+    },
+    "mat-1784352799659": {
+      "name": "Biji Kopi (Citrus Crash)",
+      "unit": "gr"
+    },
+    "sjjfrm1wz": {
+      "name": "Air Ekstraksi Espresso / Air Panas",
+      "unit": "ml"
+    },
+    "no13mnzfc": {
+      "name": "Susu UHT / Fresh Milk",
+      "unit": "ml"
+    },
+    "rbj76gq6k": {
+      "name": "Air Mineral / Campuran Larutan",
+      "unit": "ml"
+    },
+    "0mxwigv3s": {
+      "name": "Krimer Bubuk / Base Susu",
+      "unit": "gr"
+    },
+    "nflzphzdl": {
+      "name": "Susu Kental Manis (SKM)",
+      "unit": "gr"
+    },
+    "kej0g3d76": {
+      "name": "Whipping Cream / Cream Foam",
+      "unit": "gr"
+    },
+    "n8ayr5y0u": {
+      "name": "Gula Aren Cair",
+      "unit": "ml"
+    },
+    "3d2gumkbh": {
+      "name": "Sirup Vanila",
+      "unit": "ml"
+    },
+    "tcnv01k8r": {
+      "name": "Sirup Karamel",
+      "unit": "ml"
+    },
+    "23xi478il": {
+      "name": "Saus Karamel",
+      "unit": "ml"
+    },
+    "5qj2lv14u": {
+      "name": "Sirup Hazelnut",
+      "unit": "ml"
+    },
+    "crmdb2v0w": {
+      "name": "Sirup/Saus Butterscotch",
+      "unit": "ml"
+    },
+    "pd042rwnx": {
+      "name": "Sirup Pandan",
+      "unit": "ml"
+    },
+    "s9t93e11h": {
+      "name": "Sirup/Bubuk Pisang",
+      "unit": "ml/gr"
+    },
+    "dblho7abn": {
+      "name": "Sirup Jasmine",
+      "unit": "ml"
+    },
+    "kjxyahqtb": {
+      "name": "Madu",
+      "unit": "ml"
+    },
+    "l3b9v65i2": {
+      "name": "Simple Syrup / Gula Cair",
+      "unit": "ml"
+    },
+    "afesn5cll": {
+      "name": "Bubuk Coklat (Cocoa Powder)",
+      "unit": "gr"
+    },
+    "e2x4910es": {
+      "name": "Bubuk Red Velvet",
+      "unit": "gr"
+    },
+    "7k5q1yuue": {
+      "name": "Bubuk Matcha",
+      "unit": "gr"
+    },
+    "iuov8gdph": {
+      "name": "Susu Stroberi / Base Stroberi",
+      "unit": "ml"
+    },
+    "1p31w65qk": {
+      "name": "Santan / Susu Kelapa",
+      "unit": "ml"
+    },
+    "ke348nc84": {
+      "name": "Air Soda",
+      "unit": "ml"
+    },
+    "5mm2ewu6l": {
+      "name": "Air Soda (Varian 2)",
+      "unit": "ml"
+    },
+    "lxr44xqha": {
+      "name": "Jus Jeruk / Citrus Base",
+      "unit": "ml"
+    },
+    "ywf69x211": {
+      "name": "Sirup Leci",
+      "unit": "ml"
+    },
+    "39sw8xfgo": {
+      "name": "Selai / Puree Stroberi",
+      "unit": "gr"
+    },
+    "mat-1790840527918": {
+      "name": "Selai Stroberi (Jam)",
+      "unit": "gr"
+    },
+    "mat-1783607245460": {
+      "name": "Sirup / Puree Mangga",
+      "unit": "ml"
+    },
+    "mat-1784260876108": {
+      "name": "Base Mangga (Manggo Blitz)",
+      "unit": "ml"
+    },
+    "mat-1783609536177": {
+      "name": "Bubuk / Saus Keju",
+      "unit": "gr"
+    },
+    "mat-1783648402130": {
+      "name": "Sirup Leci / Peach",
+      "unit": "ml"
+    },
+    "1ll3nunut": {
+      "name": "Topping Butterscotch / Crumble",
+      "unit": "gr"
+    },
+    "ywkt5kbvv": {
+      "name": "Bubuk Kayu Manis (Cinnamon)",
+      "unit": "gr"
+    },
+    "3293xxzu5": {
+      "name": "Biskuit Marie Regal",
+      "unit": "gr"
+    },
+    "majw1uu05": {
+      "name": "Air Perasan Lemon",
+      "unit": "ml"
+    },
+    "9ihp2mjci": {
+      "name": "Irisan Lemon (Garnish)",
+      "unit": "pcs"
+    },
+    "xwhv6iy3o": {
+      "name": "Sirup / Buah Peach",
+      "unit": "ml/gr"
+    },
+    "2y8p2t6mp": {
+      "name": "Daun Teh / Base Teh",
+      "unit": "gr/ml"
+    },
+    "nq4net83h": {
+      "name": "Buah Leci (Garnish)",
+      "unit": "pcs"
+    },
+    "2pxt2xqwa": {
+      "name": "Ekstrak Bunga Telang",
+      "unit": "porsi"
+    },
+    "z1pq9rooh": {
+      "name": "Cup Plastik",
+      "unit": "pcs"
+    },
+    "8hqtaivoi": {
+      "name": "Tutup Cup (Lid) / Sedotan",
+      "unit": "pcs"
+    },
+    "h6wj2ngh7": {
+      "name": "Botol Kemasan",
+      "unit": "pcs"
+    },
+    "o6474wuo6": {
+      "name": "Tutup Botol / Label Stiker",
+      "unit": "pcs"
+    },
+    "5bet3xlsi": {
+      "name": "Kentang Goreng Beku (Frozen)",
+      "unit": "gr"
+    },
+    "slht3vbnj": {
+      "name": "Sosis / Nugget Mix",
+      "unit": "gr"
+    },
+    "uyr099nha": {
+      "name": "Item Platter Tambahan",
+      "unit": "pcs"
+    },
+    "07ezw6lr5": {
+      "name": "Tahu Bakso",
+      "unit": "pcs"
+    },
+    "s1iu88s9w": {
+      "name": "Minyak Goreng / Saus Curah",
+      "unit": "ml"
+    },
+    "deaz3gp6t": {
+      "name": "Bumbu / Garam Tabur",
+      "unit": "porsi"
+    },
+    "642xi7fem": {
+      "name": "Pelengkap Snack",
+      "unit": "pcs"
+    },
+    "wvr4ncbp2": {
+      "name": "Paper Tray / Kemasan Snack",
+      "unit": "pcs"
+    },
+    "mat-1789628926249": {
+      "name": "Saus Sambal Sachet",
+      "unit": "pcs"
+    },
+    "mat-1789628822505": {
+      "name": "Saus Tomat / Mayones Sachet",
+      "unit": "pcs"
+    },
+    "yy0rofrj0": {
+      "name": "Air Mineral Botol 600ml",
+      "unit": "pcs"
+    }
+  },
+  "products": [
+    {
+      "id": "0l52y5rz9",
+      "name": "BIT BERRY",
+      "category": "Kopi",
+      "description": "kopi susu stroberi",
+      "notes": "",
+      "price": 18000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 23,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "iuov8gdph",
+          "estimatedMaterialName": "Susu Stroberi / Base Stroberi",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "0xogo1x55",
+      "name": "HONEY FIZZ",
+      "category": "Kopi",
+      "description": "kopi madu soda",
+      "notes": "Yield 30gr",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "kjxyahqtb",
+          "estimatedMaterialName": "Madu",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "5mm2ewu6l",
+          "estimatedMaterialName": "Air Soda (Varian 2)",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "18fppyamk",
+      "name": "BERRY COMB",
+      "category": "Kopi",
+      "description": "Kopi stroberi madu",
+      "notes": "Yield 30gr",
+      "price": 22000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "ammptbkvs",
+          "estimatedMaterialName": "Biji Kopi Arabika / Blend 2",
+          "amount": 12,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "ke348nc84",
+          "estimatedMaterialName": "Air Soda",
+          "amount": 40,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "kjxyahqtb",
+          "estimatedMaterialName": "Madu",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "39sw8xfgo",
+          "estimatedMaterialName": "Selai / Puree Stroberi",
+          "amount": 15,
+          "estimatedUnit": "gr"
+        }
+      ]
+    },
+    {
+      "id": "1w6k618dt",
+      "name": "HAZEL CORE",
+      "category": "Non Kopi",
+      "description": "coklat hazelnut",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 0,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "afesn5cll",
+          "estimatedMaterialName": "Bubuk Coklat (Cocoa Powder)",
+          "amount": 5,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "5qj2lv14u",
+          "estimatedMaterialName": "Sirup Hazelnut",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 80,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "4ceacr3mk",
+      "name": "ICE BLACK",
+      "category": "Kopi",
+      "description": "americano",
+      "notes": "30gr yield",
+      "price": 18000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 120,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "5jzx1joll",
+      "name": "BUTTERSYNC",
+      "category": "Kopi",
+      "description": "kopi susu butterscotch",
+      "notes": "",
+      "price": 23000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 8,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "crmdb2v0w",
+          "estimatedMaterialName": "Sirup/Saus Butterscotch",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "kej0g3d76",
+          "estimatedMaterialName": "Whipping Cream / Cream Foam",
+          "amount": 30,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "1ll3nunut",
+          "estimatedMaterialName": "Topping Butterscotch / Crumble",
+          "amount": 5,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "6btf3e8ou",
+      "name": "DARK ERROR",
+      "category": "Non Kopi",
+      "description": "coklat susu",
+      "notes": "",
+      "price": 18000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "afesn5cll",
+          "estimatedMaterialName": "Bubuk Coklat (Cocoa Powder)",
+          "amount": 5,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "l3b9v65i2",
+          "estimatedMaterialName": "Simple Syrup / Gula Cair",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 80,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "6jgwzr5l1",
+      "name": "RED GLINT",
+      "category": "Non Kopi",
+      "description": "red velvet",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 0,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "e2x4910es",
+          "estimatedMaterialName": "Bubuk Red Velvet",
+          "amount": 27,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 20,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 30,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 80,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "afesn5cll",
+          "estimatedMaterialName": "Bubuk Coklat (Cocoa Powder)",
+          "amount": 3,
+          "estimatedUnit": "gr"
+        }
+      ]
+    },
+    {
+      "id": "6vxwjzmy8",
+      "name": "BROWN SIGNAL",
+      "category": "Kopi",
+      "description": "kopi susu aren",
+      "notes": "",
+      "price": 18000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "n8ayr5y0u",
+          "estimatedMaterialName": "Gula Aren Cair",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 5,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "7cdr0er9d",
+      "name": "SHAKERATO",
+      "category": "Kopi",
+      "description": "kopi soda lemon",
+      "notes": "yield 35gr",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "ammptbkvs",
+          "estimatedMaterialName": "Biji Kopi Arabika / Blend 2",
+          "amount": 12,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "l3b9v65i2",
+          "estimatedMaterialName": "Simple Syrup / Gula Cair",
+          "amount": 17,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "majw1uu05",
+          "estimatedMaterialName": "Air Perasan Lemon",
+          "amount": 6,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "9ihp2mjci",
+          "estimatedMaterialName": "Irisan Lemon (Garnish)",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "ke348nc84",
+          "estimatedMaterialName": "Air Soda",
+          "amount": 40,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "7qhhujv4r",
+      "name": "KENTANG GORENG",
+      "category": "Snack",
+      "description": "Kentang digoreng",
+      "notes": "",
+      "price": 22000,
+      "opexAmount": 0,
+      "includeOpex": false,
+      "wastePercentage": 0,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-10-01T10:52:33.368Z",
+      "recipe": [
+        {
+          "materialId": "5bet3xlsi",
+          "estimatedMaterialName": "Kentang Goreng Beku (Frozen)",
+          "amount": 200,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "deaz3gp6t",
+          "estimatedMaterialName": "Bumbu / Garam Tabur",
+          "amount": 1,
+          "estimatedUnit": "porsi"
+        },
+        {
+          "materialId": "642xi7fem",
+          "estimatedMaterialName": "Pelengkap Snack",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "s1iu88s9w",
+          "estimatedMaterialName": "Minyak Goreng / Saus Curah",
+          "amount": 30,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "wvr4ncbp2",
+          "estimatedMaterialName": "Paper Tray / Kemasan Snack",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "mat-1789628926249",
+          "estimatedMaterialName": "Saus Sambal Sachet",
+          "amount": 2,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "mat-1789628822505",
+          "estimatedMaterialName": "Saus Tomat / Mayones Sachet",
+          "amount": 2,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "82jd2hze7",
+      "name": "MIX PLATTER",
+      "category": "Snack",
+      "description": "Platter dimix",
+      "notes": "",
+      "price": 25000,
+      "opexAmount": 0,
+      "includeOpex": false,
+      "wastePercentage": 0,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-10-01T10:52:48.170Z",
+      "recipe": [
+        {
+          "materialId": "5bet3xlsi",
+          "estimatedMaterialName": "Kentang Goreng Beku (Frozen)",
+          "amount": 100,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "slht3vbnj",
+          "estimatedMaterialName": "Sosis / Nugget Mix",
+          "amount": 65,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "uyr099nha",
+          "estimatedMaterialName": "Item Platter Tambahan",
+          "amount": 3,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "deaz3gp6t",
+          "estimatedMaterialName": "Bumbu / Garam Tabur",
+          "amount": 1,
+          "estimatedUnit": "porsi"
+        },
+        {
+          "materialId": "642xi7fem",
+          "estimatedMaterialName": "Pelengkap Snack",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "wvr4ncbp2",
+          "estimatedMaterialName": "Paper Tray / Kemasan Snack",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "mat-1789628926249",
+          "estimatedMaterialName": "Saus Sambal Sachet",
+          "amount": 2,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "mat-1789628822505",
+          "estimatedMaterialName": "Saus Tomat / Mayones Sachet",
+          "amount": 2,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "89y25stcz",
+      "name": "SWEETFLOW",
+      "category": "Kopi",
+      "description": "kopi susu karamel maciato",
+      "notes": "",
+      "price": 23000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 50,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "23xi478il",
+          "estimatedMaterialName": "Saus Karamel",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "3d2gumkbh",
+          "estimatedMaterialName": "Sirup Vanila",
+          "amount": 15,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "kej0g3d76",
+          "estimatedMaterialName": "Whipping Cream / Cream Foam",
+          "amount": 30,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "8a1ggig2q",
+      "name": "TROPICA STATIC",
+      "category": "Kopi",
+      "description": "kopi susu kelapa",
+      "notes": "",
+      "price": 18000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 50,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 23,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "1p31w65qk",
+          "estimatedMaterialName": "Santan / Susu Kelapa",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "91m2sj4o9",
+      "name": "MOCHA TIDE",
+      "category": "Kopi",
+      "description": "kopi susu coklat ",
+      "notes": "Seasalt sejumput",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "afesn5cll",
+          "estimatedMaterialName": "Bubuk Coklat (Cocoa Powder)",
+          "amount": 5,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 30,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "bo1imk1de",
+      "name": "REGAL PHASE",
+      "category": "Non Kopi",
+      "description": "susu regal",
+      "notes": "",
+      "price": 22000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 0,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "3d2gumkbh",
+          "estimatedMaterialName": "Sirup Vanila",
+          "amount": 15,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 80,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "3293xxzu5",
+          "estimatedMaterialName": "Biskuit Marie Regal",
+          "amount": 16,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "bux5iomvg",
+      "name": "PANDAN DRIFT",
+      "category": "Kopi",
+      "description": "kopi susu pandan",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 50,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 8,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "pd042rwnx",
+          "estimatedMaterialName": "Sirup Pandan",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "cbn28xt1x",
+      "name": "SUNNY PEEL",
+      "category": "Kopi",
+      "description": "kopi susu pisang",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 50,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 8,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "s9t93e11h",
+          "estimatedMaterialName": "Sirup/Bubuk Pisang",
+          "amount": 20,
+          "estimatedUnit": "ml/gr"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "cw3vii0t8",
+      "name": "AMBER ECHO",
+      "category": "Non Kopi",
+      "description": "Coklat Karamel",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "afesn5cll",
+          "estimatedMaterialName": "Bubuk Coklat (Cocoa Powder)",
+          "amount": 5,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "tcnv01k8r",
+          "estimatedMaterialName": "Sirup Karamel",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 80,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "cxteswcn4",
+      "name": "EXTRA SHOT",
+      "category": "Kopi",
+      "description": "Robusta shot",
+      "notes": "",
+      "price": 6000,
+      "opexAmount": 0,
+      "includeOpex": false,
+      "wastePercentage": 0,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-07-13T06:07:14.265Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        }
+      ]
+    },
+    {
+      "id": "d155hbztb",
+      "name": "GREEN PULSE",
+      "category": "Non Kopi",
+      "description": "matcha latte",
+      "notes": "",
+      "price": 23000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "7k5q1yuue",
+          "estimatedMaterialName": "Bubuk Matcha",
+          "amount": 4,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "l3b9v65i2",
+          "estimatedMaterialName": "Simple Syrup / Gula Cair",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 80,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "e07pq1a34",
+      "name": "VIETNAM DRIP",
+      "category": "Kopi",
+      "description": "Kopi skm drip",
+      "notes": "",
+      "price": 20000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 15,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 150,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 30,
+          "estimatedUnit": "gr"
+        }
+      ]
+    },
+    {
+      "id": "gieq6hwb6",
+      "name": "NUT STREAM",
+      "category": "Kopi",
+      "description": "kopi susu hazelnut",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 50,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 8,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "5qj2lv14u",
+          "estimatedMaterialName": "Sirup Hazelnut",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "gp5qym699",
+      "name": "MONSWIFT",
+      "category": "Kopi",
+      "description": "Kopi susu cinamon",
+      "notes": "",
+      "price": 23000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 50,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 8,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "3d2gumkbh",
+          "estimatedMaterialName": "Sirup Vanila",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "kej0g3d76",
+          "estimatedMaterialName": "Whipping Cream / Cream Foam",
+          "amount": 30,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "ywkt5kbvv",
+          "estimatedMaterialName": "Bubuk Kayu Manis (Cinnamon)",
+          "amount": 3,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "hpqnc1i4t",
+      "name": "WHITE GLITCH",
+      "category": "Kopi",
+      "description": "kopi susu klasik",
+      "notes": "",
+      "price": 18000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 30,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "ic8uv55dg",
+      "name": "SOFT BYTE",
+      "category": "Kopi",
+      "description": "kopi susu vanila",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 7,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "3d2gumkbh",
+          "estimatedMaterialName": "Sirup Vanila",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "juy9201gz",
+      "name": "BANANA CLOUD",
+      "category": "Non Kopi",
+      "description": "SUSU PISANG CREAMY",
+      "notes": "",
+      "price": 22000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "s9t93e11h",
+          "estimatedMaterialName": "Sirup/Bubuk Pisang",
+          "amount": 10,
+          "estimatedUnit": "ml/gr"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 40,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "kej0g3d76",
+          "estimatedMaterialName": "Whipping Cream / Cream Foam",
+          "amount": 40,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "nc7m622zx",
+      "name": "AIR MINERAL",
+      "category": "Lainnya",
+      "description": "Air mineral 600ml",
+      "notes": "",
+      "price": 6000,
+      "opexAmount": 0,
+      "includeOpex": false,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-07-13T05:55:07.473Z",
+      "recipe": [
+        {
+          "materialId": "yy0rofrj0",
+          "estimatedMaterialName": "Air Mineral Botol 600ml",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "oqie2i4if",
+      "name": "ESPRESSO",
+      "category": "Kopi",
+      "description": "Espreso robusta",
+      "notes": "",
+      "price": 10000,
+      "opexAmount": 0,
+      "includeOpex": false,
+      "wastePercentage": 0,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-07-13T05:38:58.682Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "prod-1772139918905",
+      "name": "MODULE BROWN",
+      "category": "Kopi botol",
+      "description": "kopi susu aren botol",
+      "notes": "Espresso 50gr",
+      "price": 30000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 16,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 20,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "n8ayr5y0u",
+          "estimatedMaterialName": "Gula Aren Cair",
+          "amount": 45,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 135,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "h6wj2ngh7",
+          "estimatedMaterialName": "Botol Kemasan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "o6474wuo6",
+          "estimatedMaterialName": "Tutup Botol / Label Stiker",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 95,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "prod-1772139960084",
+      "name": "MODULE TROPICA",
+      "category": "Kopi botol",
+      "description": "kopi susu kelapa botol",
+      "notes": "Espresso 50gr",
+      "price": 30000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 5,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 16,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 20,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 40,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "1p31w65qk",
+          "estimatedMaterialName": "Santan / Susu Kelapa",
+          "amount": 140,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "h6wj2ngh7",
+          "estimatedMaterialName": "Botol Kemasan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "o6474wuo6",
+          "estimatedMaterialName": "Tutup Botol / Label Stiker",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "prod-1772192568146",
+      "name": "BUTTER MODULE",
+      "category": "Kopi botol",
+      "description": "",
+      "notes": "Espresso 50gr",
+      "price": 30000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 5,
+      "stock": 0,
+      "isSoldOut": false,
+      "isDeleted": true,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 16,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 20,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 16,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 130,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "h6wj2ngh7",
+          "estimatedMaterialName": "Botol Kemasan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "o6474wuo6",
+          "estimatedMaterialName": "Tutup Botol / Label Stiker",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "crmdb2v0w",
+          "estimatedMaterialName": "Sirup/Saus Butterscotch",
+          "amount": 40,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "prod-1777379410258",
+      "name": "BLOOM SIGN",
+      "category": "Kopi",
+      "description": "kopi susu jasmine",
+      "notes": "Espresso 25gr",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 12,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "dblho7abn",
+          "estimatedMaterialName": "Sirup Jasmine",
+          "amount": 15,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "prod-1777513586504",
+      "name": "TAHU BAKSO",
+      "category": "Snack",
+      "description": "Tahu pake bakso",
+      "notes": "",
+      "price": 18000,
+      "opexAmount": 0,
+      "includeOpex": false,
+      "wastePercentage": 0,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-10-01T10:53:18.934Z",
+      "recipe": [
+        {
+          "materialId": "07ezw6lr5",
+          "estimatedMaterialName": "Tahu Bakso",
+          "amount": 5,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "s1iu88s9w",
+          "estimatedMaterialName": "Minyak Goreng / Saus Curah",
+          "amount": 30,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "wvr4ncbp2",
+          "estimatedMaterialName": "Paper Tray / Kemasan Snack",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "mat-1789628926249",
+          "estimatedMaterialName": "Saus Sambal Sachet",
+          "amount": 2,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "mat-1789628822505",
+          "estimatedMaterialName": "Saus Tomat / Mayones Sachet",
+          "amount": 2,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "prod-1783182310703",
+      "name": "LONG BLACK",
+      "category": "Kopi",
+      "description": "americano double shot",
+      "notes": "60gr yield",
+      "price": 24000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 18,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 120,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "prod-1783606131016",
+      "name": "MANGO MODE",
+      "category": "Kopi",
+      "description": "",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": true,
+      "isDeleted": true,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": []
+    },
+    {
+      "id": "prod-1783606143372",
+      "name": "CHEESCODE",
+      "category": "Kopi",
+      "description": "",
+      "notes": "",
+      "price": 23000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": true,
+      "isDeleted": true,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": []
+    },
+    {
+      "id": "prod-1783607130489",
+      "name": "MANGOLIER",
+      "category": "Kopi",
+      "description": "kopi susu mangga",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 50,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 5,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "mat-1783607245460",
+          "estimatedMaterialName": "Sirup / Puree Mangga",
+          "amount": 18,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "prod-1783609494472",
+      "name": "CHEESCODE",
+      "category": "Kopi",
+      "description": "kopi susu keju creamy",
+      "notes": "",
+      "price": 23000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 8,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "kej0g3d76",
+          "estimatedMaterialName": "Whipping Cream / Cream Foam",
+          "amount": 30,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "mat-1783609536177",
+          "estimatedMaterialName": "Bubuk / Saus Keju",
+          "amount": 20,
+          "estimatedUnit": "gr"
+        }
+      ]
+    },
+    {
+      "id": "prod-1784260980738",
+      "name": "MANGGO BLITZ ",
+      "category": "Non Kopi",
+      "description": "",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": true,
+      "isDeleted": true,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "mat-1784260876108",
+          "estimatedMaterialName": "Base Mangga (Manggo Blitz)",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "5mm2ewu6l",
+          "estimatedMaterialName": "Air Soda (Varian 2)",
+          "amount": 100,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "kej0g3d76",
+          "estimatedMaterialName": "Whipping Cream / Cream Foam",
+          "amount": 20,
+          "estimatedUnit": "gr"
+        }
+      ]
+    },
+    {
+      "id": "prod-1784352672020",
+      "name": "SILENT SHOT",
+      "category": "Kopi",
+      "description": "Dirty latte kw",
+      "notes": "Espresso 30gr",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": true,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 50,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 90,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "kej0g3d76",
+          "estimatedMaterialName": "Whipping Cream / Cream Foam",
+          "amount": 30,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "l3b9v65i2",
+          "estimatedMaterialName": "Simple Syrup / Gula Cair",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "prod-1784352855702",
+      "name": "CITRUS CRASH",
+      "category": "Kopi",
+      "description": "Monblanc ala ala",
+      "notes": "Yield 25gr, foam 30gr + jeruk 10 + vanila 10",
+      "price": 23000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": true,
+      "isDeleted": false,
+      "updatedAt": "2026-11-12T09:41:41.269Z",
+      "recipe": [
+        {
+          "materialId": "mat-1784352799659",
+          "estimatedMaterialName": "Biji Kopi (Citrus Crash)",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 50,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "lxr44xqha",
+          "estimatedMaterialName": "Jus Jeruk / Citrus Base",
+          "amount": 40,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 40,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "kej0g3d76",
+          "estimatedMaterialName": "Whipping Cream / Cream Foam",
+          "amount": 30,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "3d2gumkbh",
+          "estimatedMaterialName": "Sirup Vanila",
+          "amount": 5,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "prod-b9bs1",
+      "name": "BERRY PATCH",
+      "category": "Non Kopi",
+      "description": "SUSU STROBERI JAM",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "iuov8gdph",
+          "estimatedMaterialName": "Susu Stroberi / Base Stroberi",
+          "amount": 40,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 40,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "mat-1790840527918",
+          "estimatedMaterialName": "Selai Stroberi (Jam)",
+          "amount": 30,
+          "estimatedUnit": "gr"
+        }
+      ]
+    },
+    {
+      "id": "prod-sruw4y",
+      "name": "BLACK SHIFT",
+      "category": "Kopi",
+      "description": "Americano leci / peach",
+      "notes": "",
+      "price": 22000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 50,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 100,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "mat-1783648402130",
+          "estimatedMaterialName": "Sirup Leci / Peach",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "u9k7vvwl3",
+      "name": "GOLDEN DELAY",
+      "category": "Kopi",
+      "description": "kopi susu karamel",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 50,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 10,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 8,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "tcnv01k8r",
+          "estimatedMaterialName": "Sirup Karamel",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "ublm0ywv5",
+      "name": "LYCHEE T",
+      "category": "Non Kopi",
+      "description": "teh leci",
+      "notes": "",
+      "price": 19000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 0,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "2y8p2t6mp",
+          "estimatedMaterialName": "Daun Teh / Base Teh",
+          "amount": 15,
+          "estimatedUnit": "gr/ml"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 90,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "l3b9v65i2",
+          "estimatedMaterialName": "Simple Syrup / Gula Cair",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "ywf69x211",
+          "estimatedMaterialName": "Sirup Leci",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nq4net83h",
+          "estimatedMaterialName": "Buah Leci (Garnish)",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "wdkj7zfa6",
+      "name": "MODULE WHITE",
+      "category": "Kopi botol",
+      "description": "kopi susu klasik botol",
+      "notes": "Espresso 50gr",
+      "price": 30000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 5,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "iarbj6wvy",
+          "estimatedMaterialName": "Biji Kopi Robusta / House Blend",
+          "amount": 9,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "0mxwigv3s",
+          "estimatedMaterialName": "Krimer Bubuk / Base Susu",
+          "amount": 20,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 20,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "nflzphzdl",
+          "estimatedMaterialName": "Susu Kental Manis (SKM)",
+          "amount": 50,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "no13mnzfc",
+          "estimatedMaterialName": "Susu UHT / Fresh Milk",
+          "amount": 130,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "h6wj2ngh7",
+          "estimatedMaterialName": "Botol Kemasan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "o6474wuo6",
+          "estimatedMaterialName": "Tutup Botol / Label Stiker",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "yeqed2skm",
+      "name": "PIXELADE BLUE",
+      "category": "Non Kopi",
+      "description": "leci soda telang",
+      "notes": "",
+      "price": 21000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 0,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "2pxt2xqwa",
+          "estimatedMaterialName": "Ekstrak Bunga Telang",
+          "amount": 1,
+          "estimatedUnit": "porsi"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "l3b9v65i2",
+          "estimatedMaterialName": "Simple Syrup / Gula Cair",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "ywf69x211",
+          "estimatedMaterialName": "Sirup Leci",
+          "amount": 25,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "ke348nc84",
+          "estimatedMaterialName": "Air Soda",
+          "amount": 120,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        }
+      ]
+    },
+    {
+      "id": "zy0x9ushc",
+      "name": "PEACH WAVE",
+      "category": "Kopi",
+      "description": "kopi jeruk peach",
+      "notes": "Yield 35gr",
+      "price": 22000,
+      "opexAmount": 7469,
+      "includeOpex": true,
+      "wastePercentage": 10,
+      "stock": 30,
+      "isSoldOut": false,
+      "isDeleted": false,
+      "updatedAt": "2026-11-06T10:59:14.525Z",
+      "recipe": [
+        {
+          "materialId": "ammptbkvs",
+          "estimatedMaterialName": "Biji Kopi Arabika / Blend 2",
+          "amount": 12,
+          "estimatedUnit": "gr"
+        },
+        {
+          "materialId": "l3b9v65i2",
+          "estimatedMaterialName": "Simple Syrup / Gula Cair",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "xwhv6iy3o",
+          "estimatedMaterialName": "Sirup / Buah Peach",
+          "amount": 5,
+          "estimatedUnit": "ml/gr"
+        },
+        {
+          "materialId": "rbj76gq6k",
+          "estimatedMaterialName": "Air Mineral / Campuran Larutan",
+          "amount": 10,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "lxr44xqha",
+          "estimatedMaterialName": "Jus Jeruk / Citrus Base",
+          "amount": 70,
+          "estimatedUnit": "ml"
+        },
+        {
+          "materialId": "z1pq9rooh",
+          "estimatedMaterialName": "Cup Plastik",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "8hqtaivoi",
+          "estimatedMaterialName": "Tutup Cup (Lid) / Sedotan",
+          "amount": 1,
+          "estimatedUnit": "pcs"
+        },
+        {
+          "materialId": "sjjfrm1wz",
+          "estimatedMaterialName": "Air Ekstraksi Espresso / Air Panas",
+          "amount": 48,
+          "estimatedUnit": "ml"
+        }
+      ]
+    }
+  ]
+}
