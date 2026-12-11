@@ -14,13 +14,13 @@ const config: CapacitorConfig = {
     StatusBar: {
       overlaysWebView: false,
       style: 'DARK',
-      backgroundColor: '#0C0E12',
+      backgroundColor: '#161F28',
     },
     SplashScreen: {
       launchShowDuration: 1800,
       launchAutoHide: true,
       launchFadeOutDuration: 300,
-      backgroundColor: '#0C0E12',
+      backgroundColor: '#161F28',
       androidSplashResourceName: 'splash',
       androidScaleType: 'CENTER_CROP',
       showSpinner: false,

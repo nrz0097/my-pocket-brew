@@ -7,7 +7,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icon-placeholder.svg'],
+      includeAssets: ['icon.png', 'logo.png'],
       workbox: {
         globIgnores: ['**/*.wasm'],
       },
@@ -15,15 +15,15 @@ export default defineConfig({
         name: 'My Pocket Brew',
         short_name: 'My Pocket Brew',
         description: 'Catatan kalibrasi espresso, resep manual brew, dan koleksi biji kopi 100% offline.',
-        theme_color: '#7A4A2E',
-        background_color: '#F4F5F7',
+        theme_color: '#161F28',
+        background_color: '#161F28',
         display: 'standalone',
         orientation: 'portrait',
         icons: [
           {
-            src: 'icon-placeholder.svg',
-            sizes: '192x192 512x512',
-            type: 'image/svg+xml',
+            src: 'icon.png',
+            sizes: '512x512',
+            type: 'image/png',
             purpose: 'any maskable',
           },
         ],

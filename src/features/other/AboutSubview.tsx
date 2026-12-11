@@ -9,6 +9,7 @@ import {
   DatabaseIcon,
   CompassIcon,
 } from '@phosphor-icons/react'
+import appLogo from '../../assets/app-logo.png'
 import otherStyles from './OtherPage.module.css'
 import styles from './AboutSubview.module.css'
 
@@ -37,17 +38,12 @@ export function AboutSubview({ onBack }: AboutSubviewProps) {
       </header>
 
       <div className={styles.heroCard}>
-        <div
-          className={styles.logoContainer}
-          style={{
-            background: 'var(--accent)',
-            color: 'var(--on-accent)',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-          }}
-        >
-          <CoffeeIcon size={40} weight="fill" />
+        <div className={styles.logoContainer}>
+          <img
+            src={appLogo}
+            alt="My Pocket Brew Logo"
+            className={styles.logoImg}
+          />
         </div>
         <h2 className={styles.appName}>My Pocket Brew</h2>
         <p className={styles.appTagline}>
